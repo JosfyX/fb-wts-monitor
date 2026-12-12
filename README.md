@@ -11,7 +11,7 @@ Userscript untuk memantau postingan jualan (**WTS / Sell / Jual / dll.**) di gru
   - Harga tidak ditulis (*"PM/japri"*) atau placeholder (`Rp0`, `Rp1`, `Rp123.456`) tetap lolos dengan label **`[Harga cek manual]`**.
   - Menolak postingan yang semua harga aslinya di atas batas maksimal (`> Rp 1.000.000`).
 - **Link langsung bersih:** Setiap notifikasi Telegram menyertakan URL langsung ke postingan tanpa parameter tracking.
-- **Auto-refresh ~10 menit:** Reload otomatis tiap `570–630` detik (acak agar aman untuk akun utama) lengkap dengan badge countdown kecil (`🔄 WTS mm:ss`) di pojok kiri bawah.
+- **Auto-refresh ~5 menit:** Reload otomatis tiap `270–330` detik (acak agar aman untuk akun utama) lengkap dengan badge countdown kecil (`🔄 WTS mm:ss`) di pojok kiri bawah.
 - **Anti-duplikat & proteksi akun:** Menyimpan riwayat post yang sudah terkirim, melewati post lama pada jalan pertama (*first-run seeding*), dan otomatis *pause* + kirim peringatan Telegram jika Facebook meminta login/verifikasi.
 
 ---

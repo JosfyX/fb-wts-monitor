@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         FB Group WTS Monitor -> Telegram
 // @namespace    fb-wts-monitor
-// @version      1.2.0
+// @version      1.2.1
 // @description  Auto-pantau postingan WTS (0 - 1jt & cek manual) di grup Facebook dan kirim notif + link ke Telegram
 // @match        https://www.facebook.com/groups/954011812858853*
 // @match        https://web.facebook.com/groups/954011812858853*
@@ -27,9 +27,9 @@
     MIN_REAL_PRICE: 10_000, // Angka di bawah ini (misal Rp0, Rp1, Rp123) dianggap placeholder -> [Harga cek manual]
     ALLOW_MANUAL_PRICE_CHECK: true,
 
-    // Jeda auto-reload acak ~10 menit (570-630 detik) agar pola tidak robotik dan aman untuk akun utama
-    RELOAD_MIN_SEC: 570,
-    RELOAD_MAX_SEC: 630,
+    // Jeda auto-reload acak ~5 menit (270-330 detik) agar pola tidak robotik dan aman untuk akun utama
+    RELOAD_MIN_SEC: 270,
+    RELOAD_MAX_SEC: 330,
 
     MAX_SEEN_IDS: 500,
     SNIPPET_MAX_LEN: 450,
@@ -871,7 +871,7 @@
       ? `${formatCountdown(nextReloadAt - Date.now())} (pukul ${new Date(nextReloadAt).toLocaleTimeString('id-ID')})`
       : '-';
     alert(
-      `Status FB WTS Monitor (v1.2.0)\n` +
+      `Status FB WTS Monitor (v1.2.1)\n` +
       `• Status: ${isPaused() ? 'PAUSED' : 'AKTIF'}\n` +
       `• Refresh otomatis terakhir: ${lastStr}\n` +
       `• Auto-refresh berikutnya: ${nextStr}\n` +
